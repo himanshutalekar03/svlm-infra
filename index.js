@@ -54,3 +54,15 @@ document.querySelectorAll('form[data-wa]').forEach(form => {
         closeQuoteModal();
     });
 });
+
+// Cities slider: duplicate the list so it scrolls in a seamless loop
+(() => {
+    const track = document.querySelector('.city-track');
+    if (!track || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    [...track.children].forEach(li => {
+        const c = li.cloneNode(true);
+        c.setAttribute('aria-hidden', 'true');
+        track.appendChild(c);
+    });
+    track.classList.add('run');
+})();
