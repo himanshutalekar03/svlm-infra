@@ -1,7 +1,7 @@
 /* --- VARIABLES --- */
 :root {
     --primary: #FDB813; /* Solar Yellow/Gold */
-    --secondary: #3994ea; /* Deep Blue */
+    --secondary: #1a73d1; /* Deep Blue */
     --accent: #00e0ff; /* Aqua/Cyan for Modern feel */
     --dark: #1a1a1a;
     --light: #f4f4f4;
@@ -401,76 +401,28 @@ ul { list-style: none; }
     color: var(--dark);
 }
 
-/* --- FUJI PARTNERSHIP (Radial Infographic) --- */
+/* --- FUJI PARTNERSHIP --- */
 .fuji-section {
-    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    background: linear-gradient(rgba(0,0,0,0.82), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
     background-size: cover;
     background-attachment: fixed;
     color: var(--white);
-    padding: 80px 0;
-    text-align: center;
-    overflow: hidden;
+    padding: 70px 0;
 }
-
-.fuji-header h3 { color: var(--primary); letter-spacing: 2px; text-transform: uppercase; font-size: 0.9rem; }
-.fuji-header h2 { font-size: 3rem; margin: 10px 0; }
-
-.infographic-wrapper {
-    position: relative;
-    width: 600px;
-    height: 600px;
-    margin: 50px auto 0;
-    border: 2px dashed rgba(255,255,255,0.1);
-    border-radius: 50%;
+.fuji-banner {
+    display: flex; align-items: center; justify-content: center; gap: 40px;
+    max-width: 900px; margin: 0 auto; padding: 36px;
+    background: rgba(255,255,255,0.08); border: 2px solid var(--primary); border-radius: 20px;
 }
-
-.center-circle {
-    position: absolute;
-    top: 50%; left: 50%;
-    transform: translate(-50%, -50%);
-    width: 150px; height: 150px;
-    background: var(--primary);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: 700;
-    color: var(--dark);
-    font-size: 1.2rem;
-    box-shadow: 0 0 30px rgba(253, 184, 19, 0.6);
-    z-index: 2;
+.fuji-logo-box {
+    background: #fff; border-radius: 16px; padding: 20px 28px;
+    width: 280px; height: 130px; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
 }
-
-.orbit-item {
-    position: absolute;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100px;
-    color: var(--white);
-}
-
-.orbit-item i {
-    font-size: 1.5rem;
-    background: rgba(255,255,255,0.1);
-    backdrop-filter: blur(5px);
-    padding: 15px;
-    border-radius: 50%;
-    margin-bottom: 5px;
-    border: 1px solid rgba(255,255,255,0.3);
-}
-
-.orbit-item span { font-size: 0.8rem; font-weight: 500; }
-
-/* Positioning Orbit Items (approximate degrees) */
-.item-1 { top: 0; left: 50%; transform: translateX(-50%); }
-.item-2 { top: 15%; right: 15%; }
-.item-3 { top: 45%; right: -20px; }
-.item-4 { bottom: 15%; right: 15%; }
-.item-5 { bottom: 0; left: 50%; transform: translateX(-50%); }
-.item-6 { bottom: 15%; left: 15%; }
-.item-7 { top: 45%; left: -20px; }
-
+.fuji-logo-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.fuji-fallback { color: #d7000f; font-weight: 700; font-size: 1.6rem; letter-spacing: 1px; }
+.fuji-text h3 { color: var(--primary); letter-spacing: 2px; text-transform: uppercase; font-size: 1rem; }
+.fuji-text h2 { font-size: 2.8rem; margin: 6px 0 18px; }
 
 /* --- ABOUT SECTION --- */
 .about-grid {
@@ -695,35 +647,6 @@ footer {
     .contact-wrapper { grid-template-columns: 1fr; }
     
     .about-grid { grid-template-columns: 1fr; }
-    
-    /* Modify Radial Infographic for Mobile */
-    .infographic-wrapper {
-        width: 100%;
-        height: auto;
-        border: none;
-        border-radius: 0;
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 20px;
-    }
-    
-    .center-circle {
-        position: relative;
-        top: auto; left: auto;
-        transform: none;
-        margin: 0 auto 30px;
-        grid-column: span 2;
-    }
-    
-    .orbit-item {
-        position: relative;
-        top: auto !important; left: auto !important; bottom: auto !important; right: auto !important;
-        transform: none !important;
-        width: 100%;
-        flex-direction: row;
-        gap: 10px;
-        justify-content: center;
-    }
 }
 /* --- v2 updates --- */
 html { scroll-padding-top: 80px; }
@@ -737,8 +660,6 @@ html { scroll-padding-top: 80px; }
 .hamburger { background: none; border: 0; padding: 8px; min-width: 44px; min-height: 44px; }
 .hamburger .line { display: block; }
 .hero { min-height: 560px; height: 100vh; }
-.center-circle { background: #fff; width: 170px; height: 170px; padding: 24px; }
-.center-circle img { max-width: 100%; max-height: 100%; object-fit: contain; }
 .contact-info .text-btn { font-size: .9rem; }
 .map-container { border-radius: 12px; overflow: hidden; }
 .form-note { font-size: .85rem; color: #555; margin-top: 10px; }
@@ -760,8 +681,7 @@ html { scroll-padding-top: 80px; }
     .nav-links { top: 100%; }
     .fuji-section { background-attachment: scroll; }
     .fuji-header h2 { font-size: 2.2rem; }
-    .center-circle { width: 150px; height: 150px; }
-    .section-padding { padding: 56px 0; }
+        .section-padding { padding: 56px 0; }
     .section-header h2 { font-size: 2rem; }
     .contact-wrapper { padding: 24px 18px; }
     .hero { height: auto; min-height: 88vh; padding: 100px 0 60px; }
@@ -771,3 +691,40 @@ html { scroll-padding-top: 80px; }
 }
 @media (max-width: 360px) { .logo .tagline { display: none; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* --- v3: balanced hero, Fuji banner --- */
+.nav-btn { background: var(--secondary); }
+.pillars { margin-top: -60px; position: relative; z-index: 2; }
+.pillar-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.pillar { display: flex; gap: 16px; align-items: flex-start; background: var(--white); padding: 26px; border-radius: 14px; border-bottom: 4px solid var(--primary); box-shadow: var(--shadow); transition: transform .3s; }
+.pillar:hover { transform: translateY(-5px); }
+.pillar > i { font-size: 1.6rem; color: var(--white); background: var(--secondary); width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.pillar h3 { color: var(--dark); margin-bottom: 4px; }
+.pillar p { color: #444; font-size: .93rem; margin-bottom: 8px; }
+@media (max-width: 900px) { .pillar-grid { grid-template-columns: 1fr; } .pillars { margin-top: -40px; } }
+@media (max-width: 768px) {
+    .fuji-section { padding: 50px 0; }
+    .fuji-banner { flex-direction: column; text-align: center; gap: 24px; padding: 28px 18px; }
+    .fuji-logo-box { width: 100%; max-width: 280px; }
+    .fuji-text h2 { font-size: 2.2rem; }
+}
+
+/* --- v4: product images, about mosaic, city slider --- */
+.product-card { padding: 0 0 30px; overflow: hidden; }
+.product-img img { width: 100%; height: 190px; object-fit: cover; display: block; }
+.product-card h3 { margin: 22px 20px 14px; }
+.product-card .feature-list { padding: 0 28px; margin-bottom: 24px; }
+.product-badge { z-index: 1; }
+.about-mosaic { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.about-mosaic img { width: 100%; height: 170px; object-fit: cover; border-radius: 14px; box-shadow: none; }
+.about-mosaic img:nth-child(1), .about-mosaic img:nth-child(4) { box-shadow: 6px 6px 0 var(--primary); }
+.city-slider { overflow-x: auto; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); padding: 10px 0 20px; scrollbar-width: none; }
+.city-slider::-webkit-scrollbar { display: none; }
+.city-track { display: flex; width: max-content; }
+.city-track.run { animation: cityScroll 40s linear infinite; }
+.city-slider:hover .city-track, .city-slider:focus-within .city-track { animation-play-state: paused; }
+@keyframes cityScroll { to { transform: translateX(-50%); } }
+.city-track li { display: flex; align-items: center; gap: 12px; margin-right: 18px; padding: 14px 26px; background: var(--white); border: 1px solid #dfe6ee; border-radius: 50px; box-shadow: 0 4px 12px rgba(0,0,0,.06); font-weight: 600; white-space: nowrap; color: var(--dark); }
+.city-track li i { color: #d93a2b; font-size: 1.3rem; }
+.city-track li small { display: block; font-size: .72rem; font-weight: 500; color: #555; line-height: 1.1; }
+@media (max-width: 768px) { .product-img img { height: 170px; } .about-mosaic img { height: 130px; } .city-track li { padding: 12px 20px; } }
