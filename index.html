@@ -1,423 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SVLM Infra | Solar, UPS, Electrical & Power Backup Solutions Across Maharashtra</title>
-    <meta name="description" content="Shree Vaishno L. M. Infra (SVLM Infra): solar installation, UPS, inverter and battery supply, CCTV, electrical and ATM branch infrastructure services. Offices in Nagpur and Nashik.">
-    <link rel="icon" href="images/logo.png">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Shree Vaishno L. M. Infra","alternateName":"SVLM Infra","email":"solar@svlminfra.com","telephone":["+919370598803","+919860680915"],"areaServed":["Nagpur","Nashik","Maharashtra"],"address":{"@type":"PostalAddress","streetAddress":"04, Adarsh Nagar, Near Ram Mandir, Umred Road","addressLocality":"Nagpur","postalCode":"440024","addressRegion":"Maharashtra","addressCountry":"IN"},"department":[{"@type":"LocalBusiness","name":"SVLM Infra - Nashik Branch","address":{"@type":"PostalAddress","addressLocality":"Nashik","addressRegion":"Maharashtra","addressCountry":"IN"}}]}</script>
-    
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    
-    <link rel="stylesheet" href="index.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SVLM Infra | Solar, UPS &amp; Stabilizers, Lithium Batteries, CCTV | Maharashtra</title>
+<meta name="description" content="Since 2008: solar, UPS and stabilizers, lithium batteries, CCTV and electrical work across Maharashtra. Authorized Service Partner of Fuji Electric. Offices in Nagpur and Nashik.">
+<link rel="icon" href="images/logo.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Shree Vaishno L. M. Infra","alternateName":"SVLM Infra","foundingDate":"2008","email":"solar@svlminfra.com","telephone":["+919370598803","+919860680915"],"areaServed":"Maharashtra","address":{"@type":"PostalAddress","streetAddress":"04, Adarsh Nagar, Near Ram Mandir, Umred Road","addressLocality":"Nagpur","postalCode":"440024","addressRegion":"Maharashtra","addressCountry":"IN"},"department":[{"@type":"LocalBusiness","name":"SVLM Infra - Nashik Branch","address":{"@type":"PostalAddress","addressLocality":"Nashik","addressRegion":"Maharashtra","addressCountry":"IN"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"><link rel="stylesheet" href="index.css">
 </head>
 <body>
-
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="#home" class="logo" aria-label="SVLM Infra home">
-                <img src="images/logo.png" alt="SVLM Infra logo" class="logo-img" onerror="this.remove()">
-                <div><div class="logo-name">Shree Vaishno L.M. <span>Infra</span></div>
-                <p class="tagline">Always In Your Service</p></div>
-            </a>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#solar">Solar</a></li>
-                <li><a href="#power-sales">UPS & Battery</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#fuji">Partners</a></li>
-                <li><a href="#contact" class="nav-btn">Contact Us</a></li>
-            </ul>
-            <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
-                <span class="line"></span><span class="line"></span><span class="line"></span>
-            </button>
-        </div>
-    </nav>
-
-    <section id="home" class="hero">
-        <div class="hero-overlay"></div>
-        <div class="hero-content" data-aos="fade-up">
-            <h1>Powering Tomorrow with <span class="highlight">Solar, UPS &amp; Power Backup</span></h1>
-            <p>Your trusted provider of solar systems, UPS, batteries, stabilizers and electrical solutions, delivering reliable residential, commercial and industrial services across Maharashtra.</p>
-            <div class="hero-btns">
-                <button class="btn btn-primary" onclick="openQuoteModal()">Get a Free Quote</button>
-                <a href="tel:+919370598803" class="btn btn-outline">Call Now</a>
-            </div>
-        </div>
-    </section>
-
-    <section class="pillars" aria-label="What we offer">
-        <div class="container pillar-grid">
-            <a class="pillar" href="#solar" data-aos="fade-up">
-                <i class="fas fa-solar-panel"></i>
-                <div><h3>Solar Energy</h3><p>Solar systems for homes, offices and industry.</p><span class="text-btn">Explore Solar <i class="fas fa-arrow-right"></i></span></div>
-            </a>
-            <a class="pillar" href="#power-sales" data-aos="fade-up" data-aos-delay="100">
-                <i class="fas fa-car-battery"></i>
-                <div><h3>UPS &amp; Batteries</h3><p>UPS, inverters and batteries for uninterrupted power.</p><span class="text-btn">Explore UPS <i class="fas fa-arrow-right"></i></span></div>
-            </a>
-            <a class="pillar" href="#stabilizers" data-aos="fade-up" data-aos-delay="200">
-                <i class="fas fa-gauge-high"></i>
-                <div><h3>Stabilizers</h3><p>Servo stabilizers that protect equipment from voltage fluctuation.</p><span class="text-btn">Explore Stabilizers <i class="fas fa-arrow-right"></i></span></div>
-            </a>
-        </div>
-    </section>
-
-    <section id="solar" class="section-padding">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <h2>Premium Solar Solutions</h2>
-                <p>Sustainable energy for homes and businesses</p>
-            </div>
-
-            <div class="solar-grid">
-                <div class="solar-card" data-aos="flip-left">
-                    <div class="card-img">
-                        <img loading="lazy" width="800" height="533" src="https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Rooftop Solar">
-                        <div class="overlay"></div>
-                    </div>
-                    <div class="card-content">
-                        <h3>Rooftop Solar</h3>
-                        <p>Turn your unused roof space into a power generator. Ideal for homes and small offices.</p>
-                        <a href="#contact" class="text-btn">Enquire Now <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <!-- <div class="solar-card" data-aos="flip-left" data-aos-delay="100">
-                    <div class="card-img">
-                        <img loading="lazy" width="800" height="533" src="https://images.unsplash.com/photo-1545209463-125c9287eb1c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="On-Grid Solar">
-                    </div>
-                    <div class="card-content">
-                        <h3>On-Grid Systems</h3>
-                        <p>Grid-connected solar systems that help reduce your electricity consumption from the grid.</p>
-                        <a href="#contact" class="text-btn">Enquire Now <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div> -->
-
-                <!-- <div class="solar-card" data-aos="flip-left" data-aos-delay="200">
-                    <div class="card-img">
-                        <img loading="lazy" width="800" height="533" src="https://images.unsplash.com/photo-1624397640148-949b7862c25e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Off-Grid Solar">
-                    </div>
-                    <div class="card-content">
-                        <h3>Off-Grid Systems</h3>
-                        <p>Achieve complete energy independence with battery backup, even in remote locations.</p>
-                        <a href="#contact" class="text-btn">Enquire Now <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div> -->
-
-                <div class="solar-card" data-aos="flip-left">
-                    <div class="card-img">
-                        <img loading="lazy" width="800" height="533" src="https://images.unsplash.com/photo-1558449028-b53a39d100fc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hybrid Solar">
-                    </div>
-                    <div class="card-content">
-                        <h3>Hybrid Solar</h3>
-                        <p>The best of both worlds: grid connectivity combined with battery backup.</p>
-                        <a href="#contact" class="text-btn">Enquire Now <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="solar-card" data-aos="flip-left" data-aos-delay="100">
-                    <div class="card-img">
-                        <img loading="lazy" width="800" height="533" src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Commercial Solar">
-                    </div>
-                    <div class="card-content">
-                        <h3>Commercial Solar</h3>
-                        <p>Heavy-duty installations for factories, warehouses and institutions.</p>
-                        <a href="#contact" class="text-btn">Enquire Now <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <!-- <div class="solar-card" data-aos="flip-left" data-aos-delay="200">
-                    <div class="card-img">
-                        <img loading="lazy" width="800" height="533" src="https://images.unsplash.com/photo-1581094794329-cd1361daca69?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Solar AMC">
-                    </div>
-                    <div class="card-content">
-                        <h3>Solar AMC</h3>
-                        <p>Regular maintenance and panel cleaning to keep your solar system performing well.</p>
-                        <a href="#contact" class="text-btn">Enquire Now <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div> -->
-            </div>
-        </div>
-    </section>
-
-    <section id="power-sales" class="section-padding bg-light">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <h2>UPS, Inverter, Battery &amp; Stabilizer Sales</h2>
-                <p>Supply, installation and service of UPS, inverters, batteries and stabilizers across Maharashtra.</p>
-            </div>
-
-            <div class="product-grid">
-                <div class="product-card" data-aos="fade-up">
-                    <div class="product-badge">Best Seller</div>
-                    <div class="product-img"><img src="images/ups.jpg" onerror="this.onerror=null;this.src='images/ups.svg'" alt="UPS system" loading="lazy" width="800" height="533"></div>
-                    <h3>Online & Offline UPS</h3>
-                    <ul class="feature-list">
-                        <li><i class="fas fa-check"></i> Industrial &amp; Home UPS</li>
-                        <li><i class="fas fa-check"></i> Authorized Fuji Electric Service Partner</li>
-                        <li><i class="fas fa-check"></i> 24/7 AMC Support</li>
-                    </ul>
-                    <button class="btn btn-outline-dark" onclick="openQuoteModal()">Get Price</button>
-                </div>
-
-                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
-                    <div class="product-img"><img src="images/battery.jpg" onerror="this.onerror=null;this.src='images/battery.svg'" alt="Inverter and batteries" loading="lazy" width="800" height="533"></div>
-                    <h3>Inverters & Batteries</h3>
-                    <ul class="feature-list">
-                        <li><i class="fas fa-check"></i> Tubular & SMF Batteries</li>
-                        <li><i class="fas fa-check"></i> Long-Backup Solutions</li>
-                        <li><i class="fas fa-check"></i> Replacement Warranty</li>
-                    </ul>
-                    <button class="btn btn-outline-dark" onclick="openQuoteModal()">Get Price</button>
-                </div>
-
-                <div class="product-card" id="stabilizers" data-aos="fade-up" data-aos-delay="200">
-                    <div class="product-img"><img src="images/stabilizers.png" onerror="this.onerror=null;this.src='images/stabilizer.svg'" alt="Servo stabilizer" loading="lazy" width="800" height="533"></div>
-                    <h3>Servo Stabilizers</h3>
-                    <ul class="feature-list">
-                        <li><i class="fas fa-check"></i> Oil-Cooled &amp; Air-Cooled</li>
-                        <li><i class="fas fa-check"></i> Voltage Fluctuation Protection</li>
-                        <li><i class="fas fa-check"></i> For ACs &amp; Main Lines</li>
-                    </ul>
-                    <button class="btn btn-outline-dark" onclick="openQuoteModal()">Get Price</button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="fuji" class="fuji-section">
-        <div class="container">
-            <div class="fuji-banner" data-aos="fade-up">
-                <div class="fuji-logo-box">
-                    <img src="images/fuji-electric-logo.png" alt="Fuji Electric logo" onerror="this.nextElementSibling.hidden=false;this.remove()">
-                    <span class="fuji-fallback" hidden>FUJI ELECTRIC</span>
-                </div>
-                <div class="fuji-text">
-                    <h3>Authorized Service Partner of</h3>
-                    <h2>Fuji Electric</h2>
-                    <button class="btn btn-primary" onclick="openQuoteModal()">Get a Quote</button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="services" class="services-section section-padding">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <h2>Complete Infrastructure Solutions</h2>
-                <p>Expert electrical, networking and security services</p>
-            </div>
-            
-            <div class="services-grid">
-                <div class="service-box" data-aos="fade-up">
-                    <i class="fas fa-video"></i>
-                    <h4>CCTV Security</h4>
-                    <p>Advanced surveillance installation for homes and offices.</p>
-                </div>
-                <div class="service-box" data-aos="fade-up" data-aos-delay="100">
-                    <i class="fas fa-plug"></i>
-                    <h4>Electrical Work</h4>
-                    <p>Residential and commercial wiring and networking.</p>
-                </div>
-                <div class="service-box" data-aos="fade-up" data-aos-delay="200">
-                    <i class="fas fa-building-columns"></i>
-                    <h4>ATM / Branch TIS</h4>
-                    <p>Specialized ATM TIS and branch infrastructure work.</p>
-                </div>
-                <div class="service-box" data-aos="fade-up" data-aos-delay="300">
-                    <i class="fas fa-server"></i>
-                    <h4>BMS Work</h4>
-                    <p>Building Management System (BMS) integration.</p>
-                </div>
-                <div class="service-box" data-aos="fade-up" data-aos-delay="400">
-                    <i class="fas fa-tools"></i>
-                    <h4>All ATM Activities</h4>
-                    <p>Comprehensive ATM maintenance and operations.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="cities" class="cities-section section-padding bg-light">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <h2>Cities We Serve</h2>
-                <p>Serving homes and businesses across Maharashtra</p>
-            </div>
-        </div>
-        <div class="city-slider" role="region" aria-label="Cities we serve">
-            <!-- EDIT: add or remove cities by editing the list items below -->
-            <ul class="city-track"><li><i class="fas fa-location-dot"></i><span>Nagpur<small>Head Office</small></span></li><li><i class="fas fa-location-dot"></i><span>Nashik<small>Branch Office</small></span></li><li><i class="fas fa-location-dot"></i><span>Wardha</span></li><li><i class="fas fa-location-dot"></i><span>Amravati</span></li><li><i class="fas fa-location-dot"></i><span>Chandrapur</span></li><li><i class="fas fa-location-dot"></i><span>Bhandara</span></li><li><i class="fas fa-location-dot"></i><span>Gondia</span></li><li><i class="fas fa-location-dot"></i><span>Akola</span></li><li><i class="fas fa-location-dot"></i><span>Yavatmal</span></li><li><i class="fas fa-location-dot"></i><span>Dhule</span></li><li><i class="fas fa-location-dot"></i><span>Jalgaon</span></li><li><i class="fas fa-location-dot"></i><span>Ahmednagar</span></li></ul>
-        </div>
-    </section>
-
-    <section id="about" class="about-section section-padding">
-        <div class="container about-grid">
-            <div class="about-text" data-aos="fade-right">
-                <h2>About SVLM Infra</h2>
-                <p>Welcome to <strong>Shree Vaishno L. M. Infra</strong>. With our head office in Nagpur and a branch office in Nashik, we are dedicated to transforming how you consume energy. Our tagline, "Always In Your Service", reflects our commitment to customer satisfaction.</p>
-                <p>We specialize in end-to-end solar solutions, UPS, battery and stabilizer systems, and critical electrical infrastructure. Whether it's powering an ATM, securing a branch with CCTV, or lighting up a home with solar, we are your trusted partners.</p>
-                
-                <!-- <div class="directors">
-                    <div class="director-card">
-                        <i class="fas fa-user-tie"></i>
-                        <div>
-                            <h5>Priyanka S. Hinge</h5>
-                            <a href="tel:9370598803">9370598803</a>
-                        </div>
-                    </div>
-                    <div class="director-card">
-                        <i class="fas fa-user-tie"></i>
-                        <div>
-                            <h5>Sunil M. Hinge</h5>
-                            <a href="tel:9860680915">9860680915</a>
-                        </div>
-                    </div>
-                </div> -->
-            </div>
-            <div class="about-img about-mosaic" data-aos="fade-left">
-                <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='images/solar.svg'" alt="Solar panels" loading="lazy" width="600" height="400">
-                <img src="images/ups.jpg" onerror="this.onerror=null;this.src='images/ups.svg'" alt="UPS system" loading="lazy" width="800" height="533">
-                <img src="images/stabilizers.png" onerror="this.onerror=null;this.src='images/stabilizer.svg'" alt="Servo stabilizer" loading="lazy" width="800" height="533">
-                <img src="images/cctv.webp" onerror="this.onerror=null;this.src='images/cctv.svg'" alt="CCTV security" loading="lazy" width="800" height="533">
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="contact-section section-padding">
-        <div class="container">
-            <div class="section-header">
-                <h2>Contact Us</h2>
-                <p>Get in touch for a free consultation or quote</p>
-            </div>
-            <div class="contact-wrapper">
-                <div class="contact-info" data-aos="fade-right">
-                    <div class="info-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h4>Nagpur - Head Office</h4>
-                            <p>04, Adarsh Nagar, Near Ram Mandir,<br>Umred Road, Nagpur &ndash; 440024</p>
-                            <a class="text-btn" href="https://www.google.com/maps/place/SHREE+VAISHNO+L+M+INFRA.+NAGPUR/@21.1169702,79.1303793,79m/data=!3m1!1e3!4m6!3m5!1s0x3bd4b98240d11033:0x724653d832e40a48!8m2!3d21.1171038!4d79.1304899!16s%2Fg%2F11vj632xkk?entry=ttu&g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Open in Google Maps</a>
-                        </div>
-                        
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-location-dot"></i>
-                        <div>
-                            <h4>Nashik - Branch Office</h4>
-                            <!-- EDIT: add the Nashik office address here, plus a Google Maps link like the Nagpur one -->
-                            <p>Plot No. 7, Vimaldeep House, Near RK Memorial Hospital, Vrundavan Colony, Ojhar (MIG)</p>
-                            <!-- ,Tal:Niphad, dist:Nashik. -->
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h4>Email Us</h4>
-                            <p>solar@svlminfra.com</p>
-                            <p>support@svlminfra.com</p>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-phone-alt"></i>
-                        <div>
-                            <h4>Call Us</h4>
-                            <p>+91 93705 98803</p>
-                            <p>+91 98606 80915</p>
-                        </div>
-                    </div>
-                    <div class="map-container" aria-label="Nagpur head office map">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d342.27922952622674!2d79.13037925180801!3d21.116970214814078!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4b98240d11033%3A0x724653d832e40a48!2sSHREE%20VAISHNO%20L%20M%20INFRA.%20NAGPUR!5e1!3m2!1sen!2sin!4v1797342816937!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-                    </div>
-                    
-                </div>
-
-                <div class="contact-form" data-aos="fade-left">
-                    <form data-wa>
-                        <input type="text" name="Name" placeholder="Your Name" aria-label="Your name" required>
-                        <input type="email" name="Email" placeholder="Your Email" aria-label="Your email" required>
-                        <input type="tel" name="Phone" placeholder="Your Phone" aria-label="Your phone" pattern="[0-9+\s-]{10,15}" required>
-                        <select name="Service" aria-label="Service" required>
-                            <option value="">Select a Service</option>
-                            <option>Solar Installation</option>
-                            <option>UPS / Batteries</option>
-                            <option>Stabilizers</option>
-                            <option>Solar AMC</option>
-                            <option>Electrical Work</option>
-                            <option>CCTV Security</option>
-                            <option>ATM / Branch TIS</option>
-                            <option>Other</option>
-                        </select>
-                        <textarea rows="5" name="Message" placeholder="Message" aria-label="Message"></textarea>
-                        <button type="submit" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Send on WhatsApp</button>
-                        <p class="form-note">Sending opens WhatsApp with your details so we can reply quickly.</p>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="container footer-content">
-            <div class="footer-col">
-                <div class="footer-brand"><img src="images/logo.png" alt="SVLM Infra logo" class="logo-img" onerror="this.remove()"><h3>SVLM Infra</h3></div>
-                <p>Always In Your Service. Delivering reliable solar, power backup and electrical solutions across Maharashtra.</p>
-            </div>
-            <div class="footer-col">
-                <h3>Quick Links</h3>
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#solar">Solar</a></li>
-                    <li><a href="#power-sales">Products</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h3>Our Offices</h3>
-                <p><strong>Nagpur - Head Office</strong><br>04, Adarsh Nagar, Near Ram Mandir, Umred Road, Nagpur &ndash; 440024</p>
-                <p><strong>Nashik - Branch Office</strong><br>Plot No. 7, Vimaldeep House, Near RK Memorial Hospital, Vrundavan Colony, Ojhar (MIG)</p>
-                <p><a href="tel:+919370598803">+91 93705 98803</a><br><a href="tel:+919860680915">+91 98606 80915</a></p>
-            </div>
-            <div class="footer-col">
-                <h3>Connect</h3>
-                <div class="social-icons">
-                    <!-- Add Facebook / Instagram / LinkedIn links here when your pages are ready -->
-                    <a href="https://wa.me/919370598803" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                    <a href="tel:+919370598803" aria-label="Call us"><i class="fas fa-phone"></i></a>
-                </div>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; <span id="yr">2026</span> Shree Vaishno L. M. Infra. All Rights Reserved.</p>
-        </div>
-    </footer>
-
-    <div class="float-stack">
-        <a href="tel:+919370598803" class="float-call" aria-label="Call us now"><i class="fas fa-phone"></i></a>
-        <a href="https://wa.me/919370598803?text=Hello%20SVLM%20Infra%2C%20I%20would%20like%20to%20enquire." class="float-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
-    </div>
-
-    <div id="quoteModal" class="modal" role="dialog" aria-modal="true" aria-label="Get a free quote">
-        <div class="modal-content">
-            <button class="close" onclick="closeQuoteModal()" aria-label="Close">&times;</button>
-            <h2>Get a Free Quote</h2>
-            <form data-wa>
-                <input type="text" name="Name" placeholder="Name" aria-label="Name" required>
-                <input type="tel" name="Phone" placeholder="Phone" aria-label="Phone" pattern="[0-9+\s-]{10,15}" required>
-                <button type="submit" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Request a Callback</button>
-            </form>
-        </div>
-    </div>
-
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="index.js"></script>
-</body>
-</html>
+<header class="navbar"><div class="container nav-container">
+<a href="#home" class="logo" aria-label="SVLM Infra home"><img src="images/logo.png" alt="SVLM Infra logo" class="logo-img" onerror="this.remove()"><div><div class="logo-name">Shree Vaishno L. M.  <span>Infra</span></div><p class="tagline">Always In Your Service</p></div></a>
+<ul class="nav-links" id="navLinks"><li><a href="#home">Home</a></li><li><a href="#products">Products</a></li><li><a href="#fuji">Fuji Electric</a></li><li><a href="#cities">Cities</a></li><li><a href="#about">About</a></li><li><a href="#contact" class="nav-btn">Contact Us</a></li></ul>
+<button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span class="line"></span><span class="line"></span><span class="line"></span></button>
+</div></header>
+<main>
+<section id="home" class="hero"><div class="container hero-grid">
+<div class="hero-text" data-aos="fade-up"><p class="kicker"><i class="fas fa-award"></i> Serving Maharashtra Since 2008</p>
+<h1>Solar, <span class="highlight">UPS &amp; Stabilizers</span>, Lithium Batteries &amp; CCTV</h1>
+<p class="sub">One trusted partner for power backup, solar energy, surveillance and electrical infrastructure, for homes, businesses and industry across Maharashtra.</p>
+<div class="hero-btns"><button class="btn btn-primary" onclick="openQuoteModal()">Get a Free Quote</button><a href="tel:+919370598803" class="btn btn-outline"><i class="fas fa-phone"></i> Call Now</a></div></div>
+<div class="hero-tiles" data-aos="fade-left"><figure><img src="images/solar.jpg" onerror="this.onerror=function(){this.onerror=null;this.src='images/solar.svg'};this.src='https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=80'" alt="Solar Panels" loading="lazy" width="400" height="300"><figcaption>Solar Panels</figcaption></figure><figure><img src="images/ups.jpg" onerror="this.onerror=null;this.src='images/ups.svg'" alt="UPS Systems" loading="lazy" width="400" height="300"><figcaption>UPS Systems</figcaption></figure><figure><img src="images/stabilizer.jpg" onerror="this.onerror=null;this.src='images/stabilizer.svg'" alt="Voltage Stabilizers" loading="lazy" width="400" height="300"><figcaption>Voltage Stabilizers</figcaption></figure><figure><img src="images/lithium.jpg" onerror="this.onerror=null;this.src='images/lithium.svg'" alt="Lithium Batteries" loading="lazy" width="400" height="300"><figcaption>Lithium Batteries</figcaption></figure><figure><img src="images/cctv.jpg" onerror="this.onerror=null;this.src='images/cctv.svg'" alt="CCTV Cameras" loading="lazy" width="400" height="300"><figcaption>CCTV Cameras</figcaption></figure><figure><img src="images/electrical.jpg" onerror="this.onerror=null;this.src='images/electrical.svg'" alt="Electrical and ATM work" loading="lazy" width="400" height="300"><figcaption>Electrical and ATM work</figcaption></figure><div class="since-badge"><span>Since</span><strong>2008</strong></div></div>
+</div></section>
+<section class="trust"><div class="container trust-grid">
+<div><i class="fas fa-calendar-check"></i><div><strong>Since 2008</strong><span>Serving customers for years</span></div></div>
+<div><i class="fas fa-handshake"></i><div><strong>Authorized Service Partner</strong><span>of Fuji Electric</span></div></div>
+<div><i class="fas fa-location-dot"></i><div><strong>15+ Cities</strong><span>across Maharashtra</span></div></div>
+</div></section>
+<section id="products" class="section-padding"><div class="container">
+<div class="section-header" data-aos="fade-up"><h2>What We Do</h2><p>Products and services we supply, install and maintain</p></div>
+<div class="pgrid"><article class="pcard" data-aos="fade-up"><div class="pimg"><img src="images/solar.jpg" onerror="this.onerror=function(){this.onerror=null;this.src='images/solar.svg'};this.src='https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=80'" alt="Solar Panels" loading="lazy" width="800" height="533"></div><div class="pbody"><h3>Solar Energy Solutions</h3><p>Solar systems for homes, offices, commercial and industrial sites.</p><ul><li><i class="fas fa-check"></i>Rooftop, on-grid and hybrid systems</li><li><i class="fas fa-check"></i>Commercial and industrial installations</li><li><i class="fas fa-check"></i>Solar maintenance and AMC</li></ul><button class="btn btn-primary" onclick="openQuoteModal('Solar Installation')">Get a Quote</button></div></article><article class="pcard" data-aos="fade-up"><div class="pimg"><img src="images/ups.jpg" onerror="this.onerror=null;this.src='images/ups.svg'" alt="UPS Systems" loading="lazy" width="800" height="533"></div><div class="pbody"><h3>UPS Systems</h3><p>Reliable UPS power backup for homes, offices, banks, ATMs and industry.</p><ul><li><i class="fas fa-check"></i>Home, office and industrial UPS</li><li><i class="fas fa-check"></i>Supply and installation</li><li><i class="fas fa-check"></i>Service, maintenance and AMC</li></ul><button class="btn btn-primary" onclick="openQuoteModal('UPS Systems')">Get a Quote</button></div></article><article class="pcard" data-aos="fade-up"><div class="pimg"><img src="images/stabilizer.jpg" onerror="this.onerror=null;this.src='images/stabilizer.svg'" alt="Voltage Stabilizers" loading="lazy" width="800" height="533"></div><div class="pbody"><h3>Voltage Stabilizers</h3><p>Servo stabilizers that protect equipment from voltage fluctuation.</p><ul><li><i class="fas fa-check"></i>Oil-cooled and air-cooled types</li><li><i class="fas fa-check"></i>For ACs and main lines</li><li><i class="fas fa-check"></i>Service and AMC</li></ul><button class="btn btn-primary" onclick="openQuoteModal('Voltage Stabilizers')">Get a Quote</button></div></article><article class="pcard" data-aos="fade-up"><div class="pimg"><img src="images/lithium.jpg" onerror="this.onerror=null;this.src='images/lithium.svg'" alt="Lithium Batteries" loading="lazy" width="800" height="533"></div><div class="pbody"><h3>Lithium Batteries</h3><p>Lithium battery solutions for power backup and solar storage.</p><ul><li><i class="fas fa-check"></i>For UPS, inverters and solar</li><li><i class="fas fa-check"></i>Compact, low-maintenance storage</li><li><i class="fas fa-check"></i>Replacement and service</li></ul><button class="btn btn-primary" onclick="openQuoteModal('Lithium Batteries')">Get a Quote</button></div></article><article class="pcard" data-aos="fade-up"><div class="pimg"><img src="images/cctv.jpg" onerror="this.onerror=null;this.src='images/cctv.svg'" alt="CCTV Cameras" loading="lazy" width="800" height="533"></div><div class="pbody"><h3>CCTV &amp; Surveillance</h3><p>Surveillance systems supplied, installed and maintained.</p><ul><li><i class="fas fa-check"></i>Camera supply and installation</li><li><i class="fas fa-check"></i>Configuration and setup</li><li><i class="fas fa-check"></i>Maintenance and AMC</li></ul><button class="btn btn-primary" onclick="openQuoteModal('CCTV Security')">Get a Quote</button></div></article><article class="pcard" data-aos="fade-up"><div class="pimg"><img src="images/electrical.jpg" onerror="this.onerror=null;this.src='images/electrical.svg'" alt="Electrical and ATM work" loading="lazy" width="800" height="533"></div><div class="pbody"><h3>Electrical, ATM &amp; BMS</h3><p>Electrical infrastructure and technical work for commercial sites.</p><ul><li><i class="fas fa-check"></i>Electrical wiring and networking</li><li><i class="fas fa-check"></i>ATM / Branch TIS work</li><li><i class="fas fa-check"></i>BMS integration</li></ul><button class="btn btn-primary" onclick="openQuoteModal('Electrical / ATM / BMS')">Get a Quote</button></div></article></div></div></section>
+<section id="fuji" class="fuji-section"><div class="container">
+<div class="fuji-header" data-aos="fade-up"><h3>Authorized Service Partner of</h3><h2>Fuji Electric</h2><p>Providing World-Class Power Solutions</p></div>
+<div class="orbit" data-aos="zoom-in"><div class="center-circle"><img src="images/fuji-electric-logo2.png" alt="Fuji Electric logo" onerror="this.nextElementSibling.hidden=false;this.remove()"><span hidden>Fuji<br>Electric</span></div><div class="orbit-item" style="--a:0deg"><i class="fas fa-headset"></i><span>24/7 Service</span></div><div class="orbit-item" style="--a:60deg"><i class="fas fa-mobile-alt"></i><span>App Requests</span></div><div class="orbit-item" style="--a:120deg"><i class="fas fa-file-alt"></i><span>E-Service Reporting</span></div><div class="orbit-item" style="--a:180deg"><i class="fas fa-language"></i><span>Multi-lang Support</span></div><div class="orbit-item" style="--a:240deg"><i class="fas fa-map-marker-alt"></i><span>80+ Locations</span></div><div class="orbit-item" style="--a:300deg"><i class="fas fa-cogs"></i><span>Spares (24 Locs)</span></div></div>
+</div></section>
+<section id="cities" class="section-padding bg-light"><div class="container"><div class="section-header" data-aos="fade-up"><h2>Cities We Serve</h2><p>15+ cities across Maharashtra</p></div></div>
+<div class="city-slider" role="region" aria-label="Cities we serve"><!-- EDIT: add or remove cities in this list --><ul class="city-track"><li><i class="fas fa-location-dot"></i><span>Nagpur<small>Head Office</small></span></li><li><i class="fas fa-location-dot"></i><span>Nashik<small>Branch Office</small></span></li><li><i class="fas fa-location-dot"></i><span>Pune</span></li><li><i class="fas fa-location-dot"></i><span>Chhatrapati Sambhajinagar</span></li><li><i class="fas fa-location-dot"></i><span>Amravati</span></li><li><i class="fas fa-location-dot"></i><span>Solapur</span></li><li><i class="fas fa-location-dot"></i><span>Kolhapur</span></li><li><i class="fas fa-location-dot"></i><span>Wardha</span></li><li><i class="fas fa-location-dot"></i><span>Chandrapur</span></li><li><i class="fas fa-location-dot"></i><span>Dhule</span></li><li><i class="fas fa-location-dot"></i><span>Mumbai</span></li><li><i class="fas fa-location-dot"></i><span>Thane</span></li><li><i class="fas fa-location-dot"></i><span>Nanded</span></li><li><i class="fas fa-location-dot"></i><span>Akola</span></li><li><i class="fas fa-location-dot"></i><span>Jalgaon</span></li><li><i class="fas fa-location-dot"></i><span>Latur</span></li><li><i class="fas fa-location-dot"></i><span>Ahmednagar</span></li></ul></div></section>
+<section id="about" class="section-padding"><div class="container about-grid">
+<div data-aos="fade-right"><h2 class="h2">About Us</h2><p class="since-line"><i class="fas fa-award"></i> Working since 2008</p>
+<p>Shree Vaishno L. M. Infra (SVLM Infra) provides solar solutions, UPS and stabilizers, lithium batteries, CCTV and critical electrical infrastructure. With our head office in Nagpur and a branch office in Nashik, we serve homes, businesses and institutions across Maharashtra.</p>
+<p>Our tagline, "Always In Your Service", reflects our commitment to customer satisfaction.</p></div>
+<ul class="why" data-aos="fade-left"><li><i class="fas fa-check-circle"></i> Authorized Service Partner of Fuji Electric</li><li><i class="fas fa-check-circle"></i> Solar, power backup, security and electrical work under one roof</li><li><i class="fas fa-check-circle"></i> Residential, commercial and industrial customers</li><li><i class="fas fa-check-circle"></i> Offices in Nagpur and Nashik</li><li><i class="fas fa-check-circle"></i> Service in 15+ cities across Maharashtra</li></ul>
+</div></section>
+<section id="contact" class="section-padding bg-light"><div class="container">
+<div class="contact-head"><h2 class="h2">Contact Us</h2><p>Call us, email us or send your enquiry on WhatsApp.</p></div>
+<div class="contact2"><div class="c-left">
+<div class="office-grid">
+<div class="office"><h3>Head Office, Nagpur</h3><p>04, Adarsh Nagar, Near Ram Mandir, Umred Road, Nagpur &ndash; 440024</p><a class="map-link" href="https://www.google.com/maps/place/SHREE+VAISHNO+L+M+INFRA.+NAGPUR/@21.1169702,79.1303793,79m/data=!3m1!1e3!4m6!3m5!1s0x3bd4b98240d11033:0x724653d832e40a48!8m2!3d21.1171038!4d79.1304899" target="_blank" rel="noopener"><i class="fas fa-location-dot"></i> Open in Google Maps</a></div>
+<div class="office"><h3>Branch Office, Nashik</h3><p>Plot No. 7, Vimaldeep House, Near RK Memorial Hospital, Vrundavan Colony, Ojhar (MIG), Nashik</p><!-- EDIT: add a Google Maps link for Nashik here when available --></div></div>
+<div class="chips"><a class="chip" href="tel:+919370598803"><i class="fas fa-phone"></i>+91 93705 98803</a><a class="chip" href="mailto:solar@svlminfra.com"><i class="fas fa-envelope"></i>solar@svlminfra.com</a>
+<a class="chip" href="tel:+919860680915"><i class="fas fa-phone"></i>+91 98606 80915</a><a class="chip" href="mailto:support@svlminfra.com"><i class="fas fa-envelope"></i>support@svlminfra.com</a></div>
+<div class="map-container"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d342.27922952622674!2d79.13037925180801!3d21.116970214814078!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4b98240d11033%3A0x724653d832e40a48!2sSHREE%20VAISHNO%20L%20M%20INFRA.%20NAGPUR!5e1!3m2!1sen!2sin!4v1797342816937!5m2!1sen!2sin" title="Nagpur head office map" width="600" height="320" style="border:0" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div>
+<div class="form-card"><h3>Send an enquiry</h3><form data-wa>
+<div class="frow"><div class="fld"><label for="f-name">Name</label><input id="f-name" type="text" name="Name" autocomplete="name" required></div><div class="fld"><label for="f-phone">Phone</label><input id="f-phone" type="tel" name="Phone" autocomplete="tel" pattern="[0-9+\s-]{10,15}" required></div></div>
+<div class="frow"><div class="fld"><label for="f-email">Email <span>(optional)</span></label><input id="f-email" type="email" name="Email" autocomplete="email"></div><div class="fld"><label for="f-city">City</label><input id="f-city" type="text" name="City" autocomplete="address-level2" required></div></div>
+<div class="fld"><label for="f-service">Service</label><select id="f-service" name="Service" required><option value="">Select a service</option><option>Solar Installation</option><option>UPS Systems</option><option>Voltage Stabilizers</option><option>Lithium Batteries</option><option>CCTV Security</option><option>Electrical / ATM / BMS</option><option>Other</option></select></div>
+<div class="fld"><label for="f-msg">Message <span>(optional)</span></label><textarea id="f-msg" name="Message" rows="5"></textarea></div>
+<button type="submit" class="btn btn-wa"><i class="fab fa-whatsapp"></i> Continue on WhatsApp</button>
+<p class="form-note">This button opens WhatsApp with your details filled in. We receive your enquiry once you send the message.</p></form></div>
+</div></div></section>
+</main>
+<footer><div class="container footer-content">
+<div class="footer-col"><div class="footer-brand"><img src="images/logo.png" alt="SVLM Infra logo" class="logo-img" onerror="this.remove()"><h3>SVLM Infra</h3></div><p>Always In Your Service. Solar, UPS and stabilizers, lithium batteries, CCTV and electrical solutions since 2008.</p></div>
+<div class="footer-col"><h3>Quick Links</h3><ul><li><a href="#products">Products</a></li><li><a href="#fuji">Fuji Electric</a></li><li><a href="#cities">Cities We Serve</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></div>
+<div class="footer-col"><h3>Our Offices</h3><p><strong>Nagpur - Head Office</strong><br>04, Adarsh Nagar, Near Ram Mandir, Umred Road, Nagpur &ndash; 440024</p><p><strong>Nashik - Branch Office</strong><br>Plot No. 7, Vimaldeep House, Near RK Memorial Hospital, Vrundavan Colony, Ojhar (MIG)</p><p><a href="tel:+919370598803">+91 93705 98803</a><br><a href="tel:+919860680915">+91 98606 80915</a></p></div>
+<div class="footer-col"><h3>Follow Us</h3><div class="social-icons"><a data-instagram href="#" target="_blank" rel="noopener" aria-label="Instagram" hidden><i class="fab fa-instagram"></i></a><a href="https://wa.me/919370598803" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a><a href="tel:+919370598803" aria-label="Call us"><i class="fas fa-phone"></i></a></div></div>
+</div><div class="footer-bottom"><p>&copy; <span id="yr">2026</span> Shree Vaishno L. M. Infra. All Rights Reserved.</p></div></footer>
+<div class="float-stack"><a data-instagram href="#" class="float-insta" target="_blank" rel="noopener" aria-label="Instagram" hidden><i class="fab fa-instagram"></i></a><a href="tel:+919370598803" class="float-call" aria-label="Call us now"><i class="fas fa-phone"></i></a><a href="https://wa.me/919370598803?text=Hello%20SVLM%20Infra%2C%20I%20would%20like%20to%20enquire." class="float-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a></div>
+<div id="quoteModal" class="modal" role="dialog" aria-modal="true" aria-label="Get a free quote"><div class="modal-content"><button class="close" onclick="closeQuoteModal()" aria-label="Close">&times;</button><h2>Get a Free Quote</h2>
+<form data-wa><input type="text" name="Name" placeholder="Name" aria-label="Name" required><input type="tel" name="Phone" placeholder="Phone" aria-label="Phone" pattern="[0-9+\s-]{10,15}" required>
+<select name="Service" id="modalService" aria-label="Service" required><option value="">Select a Service</option><option>Solar Installation</option><option>UPS Systems</option><option>Voltage Stabilizers</option><option>Lithium Batteries</option><option>CCTV Security</option><option>Electrical / ATM / BMS</option><option>Other</option></select>
+<button type="submit" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Request a Callback</button></form></div></div>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script><script src="index.js"></script>
+</body></html>
